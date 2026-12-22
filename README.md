@@ -1,5 +1,5 @@
-https://rllom.github.io/radioandromeda/silais/centromando/bb.png
+https://rllom.github.io/silais/centromando/bb.png
 <br>
-https://rllom.github.io/radioandromeda/silais/centromando/dead.png
+https://rllom.github.io/silais/centromando/dead.png
 <br>
-https://rllom.github.io/radioandromeda/silais/centromando/egre.png
+https://rllom.github.io/silais/centromando/egre.png
