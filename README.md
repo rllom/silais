@@ -3,3 +3,7 @@ https://rllom.github.io/silais/centromando/bb.png
 https://rllom.github.io/silais/centromando/dead.png
 <br>
 https://rllom.github.io/silais/centromando/egre.png
+<br>
+https://rllom.github.io/silais/centromando/nacimientos.html
+<br>
+https://rllom.github.io/silais/centromando/defunciones.html
