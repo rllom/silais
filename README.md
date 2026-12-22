@@ -7,3 +7,5 @@ https://rllom.github.io/silais/centromando/egre.png
 https://rllom.github.io/silais/centromando/nacimientos.html
 <br>
 https://rllom.github.io/silais/centromando/defunciones.html
+<br>
+https://rllom.github.io/silais/centromando/egresos.html
