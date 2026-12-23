@@ -148,11 +148,15 @@ body.radio #tk{display:none}body.radio .np{display:flex}
     <a href="defunciones.html" target="_self" title="Defunciones">
       <img src="https://rllom.github.io/silais/centromando/dead.png" alt"Defunciones">
     </a>
-    <a href="" target="_self" title="Egresos">
+    <a href=""egresos.html target="_self" title="Egresos">
       <img src="https://rllom.github.io/silais/centromando/egre.png" alt="Egresos">
+    </a>
+    <a href="rrhh.html" target="_self" title="RRHH">
+      <img src="https://rllom.github.io/silais/centromando/rrhh.png" alt="RRHH">
     </a>
   </div>
 </div>
+
 
 </section>
 <script>
@@ -202,7 +206,7 @@ function update(){
  `<b>${pct(hosp,n)}</b> de los nacimientos ocurrió en hospital`,`<b>${N(c(r=>r[K.db]))}</b> partos múltiples y <b>${N(c(r=>r[K.ml]))}</b> casos con malformación`];
  tk.innerHTML=tips[ti2%tips.length];charts();
 }
-setInterval(()=>{tk.style.opacity=0;setTimeout(()=>{ti2=(ti2+1)%tips.length;tk.innerHTML=tips[ti2];tk.style.opacity=1},600)},7000);
+setInterval(()=>{tk.style.opacity=0;setTimeout(()=>{ti2=(ti2+1)%tips.length;tk.innerHTML=tips[ti2];tk.style.opacity=1},600)},10000);
 update();auto();
 // radio
 const au=new Audio(),pl=document.getElementById('pl'),PLAY='<svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg>',STOP='<svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>';
