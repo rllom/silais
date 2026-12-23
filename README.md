@@ -9,3 +9,5 @@ https://rllom.github.io/silais/centromando/nacimientos.html
 https://rllom.github.io/silais/centromando/defunciones.html
 <br>
 https://rllom.github.io/silais/centromando/egresos.html
+<br>
+https://rllom.github.io/silais/centromando/rrhh.html
